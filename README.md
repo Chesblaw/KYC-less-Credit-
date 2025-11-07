@@ -62,37 +62,12 @@ This score determines **Loan-to-Value (LTV)** ratios and access to lending pools
 ```
 ├── contracts/ # Solidity smart contracts
 │ ├── CreditScore.sol # Reputation scoring contract
-│ ├── LendingPool.sol # Lending logic
-│ ├── GovernanceDAO.sol # DAO governance
-│ └── interfaces/ # Shared interfaces
 │
-├── circuits/ # Circom ZK-SNARK circuits
-│ ├── score.circom
-│ └── proof.circom
+├── test/ # Hardhat & ZK tests
+│ ├── CreditScore.test.ts
 │
 ├── scripts/ # Hardhat deployment & verification
 │ ├── deploy.js
-│
-├── frontend/ # Next.js frontend app
-│ ├── app/ 
-│ │ ├── dashboard/ # User dashboard
-│ │ ├── borrow/ # Borrowing flow
-│ │ ├── lend/ # Lending pools
-│ │ ├── reputation/ # Reputation score visualization
-│ │ ├── governance/ # DAO governance interface
-│ │ └── layout.tsx
-│ ├── components/ # Reusable UI (shadcn/ui)
-│ ├── hooks/ # Wallet and score logic
-│ ├── lib/ # API clients, utils, config
-│ ├── public/ # Static assets
-│ ├── constants/ # App constants
-│ ├── next.config.js
-│ └── tailwind.config.js
-│
-├── test/ # Hardhat & ZK tests
-│ ├── credit.test.js
-│ ├── pool.test.js
-│ └── proof.test.js
 │
 ├── .env.example 
 ├── hardhat.config.js 
